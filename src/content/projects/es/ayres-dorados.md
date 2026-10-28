@@ -31,4 +31,4 @@ Hice el sitio desde cero: diseño, desarrollo e integración del motor de reserv
 
 ## Resultado
 
-Un sitio liviano y rápido en conexiones móviles, con un camino directo a la reserva. Además, fue la base para [Simplicity Systems](/projects/simplicity-systems/), el sistema que hoy usa la recepción del lodge.
+Un sitio liviano y rápido en conexiones móviles, con un camino directo a la reserva. Además, fue la base para [Simplicity Systems](/projects/simplicity-systems/), el sistema que hoy usa la recepción del lodge, y para el [bot y panel de reservas](/projects/panel-reservas/) que controla las sobreventas.
