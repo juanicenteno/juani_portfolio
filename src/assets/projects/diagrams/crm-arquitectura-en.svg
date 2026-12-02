@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="Architecture of the Punta Norte booking CRM" font-family="Inter, Segoe UI, system-ui, sans-serif">
+<title>Architecture of the Punta Norte booking CRM</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect width="960" height="430" rx="14" fill="#0e0e16"/>
+<rect x="20" y="140" width="200" height="76" rx="10" fill="#161622" stroke="#cd5ff8" stroke-width="1.5"/>
+<text x="120.0" y="167.0" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">/admin dashboard</text>
+<text x="120.0" y="186.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">React island</text>
+<text x="120.0" y="201.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">operator and admin</text>
+<rect x="260" y="140" width="210" height="76" rx="10" fill="#161622" stroke="#2c2c3c" stroke-width="1.5"/>
+<text x="365.0" y="167.0" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">Nginx</text>
+<text x="365.0" y="186.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">HTTPS · static files</text>
+<text x="365.0" y="201.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">/api/admin proxy</text>
+<rect x="510" y="140" width="210" height="76" rx="10" fill="#161622" stroke="#cd5ff8" stroke-width="1.5"/>
+<text x="615.0" y="167.0" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">FastAPI</text>
+<text x="615.0" y="186.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">validates dates and capacity</text>
+<text x="615.0" y="201.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">blocks overlaps</text>
+<rect x="750" y="140" width="190" height="76" rx="10" fill="#161622" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="845.0" y="167.0" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">SQLite</text>
+<text x="845.0" y="186.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">bookings, payments, companies</text>
+<text x="845.0" y="201.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">users and history</text>
+<rect x="260" y="24" width="210" height="70" rx="10" fill="#161622" stroke="#2c2c3c" stroke-width="1.5"/>
+<text x="365.0" y="48.0" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">Public website</text>
+<text x="365.0" y="67.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">static Astro</text>
+<text x="365.0" y="82.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">rates and inquiries</text>
+<rect x="300" y="300" width="180" height="66" rx="10" fill="#161622" stroke="#2c2c3c" stroke-width="1.5"/>
+<text x="390.0" y="330.0" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">Google Sheets</text>
+<text x="390.0" y="349.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">LOG_RESERVAS sheet</text>
+<rect x="510" y="300" width="210" height="66" rx="10" fill="#161622" stroke="#2c2c3c" stroke-width="1.5"/>
+<text x="615.0" y="330.0" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">Excel &amp; PDF</text>
+<text x="615.0" y="349.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">openpyxl · printed HTML</text>
+<rect x="750" y="300" width="190" height="66" rx="10" fill="#161622" stroke="#2c2c3c" stroke-width="1.5"/>
+<text x="845.0" y="330.0" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">Attachments</text>
+<text x="845.0" y="349.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">invoices on disk</text>
+<rect x="750" y="24" width="190" height="70" rx="10" fill="#161622" stroke="#2c2c3c" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="845.0" y="56.0" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">Daily backup</text>
+<text x="845.0" y="75.0" text-anchor="middle" font-size="11.5" fill="#94a3b8">database + attachments</text>
+<path d="M220,178 L260,178" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M470,178 L510,178" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M720,178 L750,178" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M365,140 L365,94" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="380" y="122" text-anchor="start" font-size="11.5" fill="#b4bfd0" stroke="#0e0e16" stroke-width="5" paint-order="stroke" stroke-linejoin="round">serves</text>
+<path d="M560,216 L390,300" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="430" y="262" text-anchor="middle" font-size="11.5" fill="#b4bfd0" stroke="#0e0e16" stroke-width="5" paint-order="stroke" stroke-linejoin="round">in the background, one-way</text>
+<path d="M615,216 L615,300" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M680,216 L845,300" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M845,140 L845,94" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#a)"/>
+<text x="480.0" y="410" text-anchor="middle" font-size="12" fill="#94a3b8">The CRM is the source of truth: “available” means there is no occupancy row in the database.</text>
+</svg>

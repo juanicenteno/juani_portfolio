@@ -1,8 +1,8 @@
 ---
-title: "Simplicity Systems | Herramientas internas"
+title: "Herramientas de recepción | Ayres Dorados"
 summary: "Sistema de gestión que usa a diario la recepción de Ayres Dorados para cargar reservas, controlar la disponibilidad y generar vouchers en PDF."
 category: client
-order: 5
+order: 6
 image: ../../../assets/projects/simplicity_systems.png
 highlight: "En uso en Ayres Dorados"
 role: "Diseño y desarrollo completo"

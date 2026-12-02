@@ -2,7 +2,7 @@
 title: "Ayres Dorados | Lodge Hotel"
 summary: "Website for a lodge in Sierra Grande, Argentina, built from scratch with Astro and React: design, development and booking engine integration."
 category: client
-order: 2
+order: 5
 image: ../../../assets/projects/ayres_dorados.png
 role: "Design, development and booking engine integration"
 technologies: ["Astro", "React", "Embla Carousel", "EmailJS"]
@@ -31,4 +31,4 @@ I built the site from scratch: design, development and booking engine integratio
 
 ## Result
 
-A lightweight site that's fast on mobile connections, with a direct path to booking. It also laid the groundwork for [Simplicity Systems](/en/projects/simplicity-systems/), the system the lodge's front desk uses today, and for the [booking bot and dashboard](/en/projects/panel-reservas/) that catches overbookings.
+A lightweight site that's fast on mobile connections, with a direct path to booking. It also laid the groundwork for the [front desk tools](/en/projects/simplicity-systems/), the system the lodge's front desk uses today, and for the [booking bot and dashboard](/en/projects/panel-reservas/) that catches overbookings.

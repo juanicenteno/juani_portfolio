@@ -2,7 +2,7 @@
 title: "Yvy Travel | Agencia de viajes"
 summary: "Sitio para una agencia de viajes de Buenos Aires y Misiones, hecho con Next.js 16: identidad visual propia y un armador de viajes que convierte cada consulta en un mensaje de WhatsApp listo para responder."
 category: client
-order: 3
+order: 7
 image: ../../../assets/projects/yvy_travel.png
 highlight: "Armador de viajes → WhatsApp"
 role: "Diseño, desarrollo y despliegue en VPS"

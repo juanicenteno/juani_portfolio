@@ -17,6 +17,10 @@ const projects = defineCollection({
       technologies: z.array(z.string()),
       github: z.string().url().optional(),
       website: z.string().url().optional(),
+      // Extra screenshots shown on the detail page, each with a short caption
+      gallery: z.array(z.object({ src: image(), caption: z.string() })).optional(),
+      // Note under the gallery title, e.g. "Screenshots use sample data"
+      galleryNote: z.string().optional(),
     }),
 });
 

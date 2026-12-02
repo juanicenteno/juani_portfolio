@@ -2,8 +2,7 @@
 title: "Ayres de Calafate | Boutique Hotel"
 summary: "Official website for a boutique hotel in Patagonia. I designed and built it in React + Vite, then migrated it to Next.js 15 for SSR, SEO and three languages."
 category: client
-order: 1
-featured: true
+order: 3
 image: ../../../assets/projects/ayres_calafate.png
 highlight: "Lighthouse 40 → 100"
 role: "Design, development and booking engine integration"

@@ -3,7 +3,7 @@ export const t = {
   hello_im: "¡Hola, soy Juan Ignacio!",
   hello_subtitle: "Desarrollador Web",
   hello_subtitlePartColor: "Full Stack",
-  hello_subtitlePart2: "Desde Argentina, construyo productos web rápidos, escalables y con foco en resultados reales.",
+  hello_subtitlePart2: "Desde Argentina. Construyo sistemas que están en producción para hoteles: frontends en Next.js y Astro, APIs en Python con FastAPI y bots que integran motores de reserva con Google Sheets.",
   my_mission: "Estudiando en UTN",
   my_missionSubtitle: "Actualmente cursando la",
   my_missionSubtitleColor: "Tecnicatura Universitaria en Programación.",
@@ -16,9 +16,9 @@ export const t = {
 
   i_am: "Soy",
   about_meDescColor: "desarrollador web full stack",
-  about_meDesc: "con foco en el ecosistema moderno:",
-  about_meDescColor2: "Next.js, Astro y React.",
-  about_meDesc2: "Programo desde 2022 y trabajé en proyectos reales para clientes del sector hotelero y turístico en Argentina.",
+  about_meDesc: "Trabajo con",
+  about_meDescColor2: "Next.js, Astro, React y Python (FastAPI).",
+  about_meDesc2: "Diseñé, desarrollé y desplegué sistemas que hoy usan a diario hoteles y alojamientos de Argentina: sitios multilingües, un CRM de reservas y un bot que detecta sobreventas.",
 
   about_meDesc3: "Antes de dedicarme al desarrollo, trabajé en comunicación digital — lo que me da una mirada más completa sobre cómo las decisiones técnicas impactan en el usuario final.",
   about_meDescColor4: "",
@@ -28,11 +28,11 @@ export const t = {
   about_meDescColor5: "Tecnicatura Universitaria en Programación",
   about_meDesc6: "en la UTN.",
   about_meDescColor6: "",
-  about_meDesc7: "Mi primera línea de código fue escrita alrededor de",
-  about_meDesc8: "y no he dejado de construir desde entonces.",
+  about_meDesc7: "Escribí mi primera línea de código en",
+  about_meDesc8: "y desde entonces no paré de construir.",
 
   visit_gitHub: "Visitá mi GitHub",
-  contact_me: "Contáctame",
+  contact_me: "Contactame",
 
   my_studies: "Mis estudios",
   my_studies_subtitle: "Mi trayectoria académica y los proyectos que fui construyendo en el camino.",
@@ -52,7 +52,7 @@ export const t = {
   university_follow: "Seguí mi proceso →",
 
   projects_title: "Proyectos Destacados",
-  projects_subTitle: "Trabajo real para clientes reales: sitios y herramientas enfocados en performance, SEO y en resolver problemas concretos del negocio.",
+  projects_subTitle: "Sistemas en producción para clientes reales. En cada caso explico el problema, la arquitectura y las decisiones técnicas que tomé.",
   projects_client_title: "Trabajo para clientes",
   projects_personal_title: "Productos y proyectos propios",
   projects_personal_subTitle: "Lo que construyo por mi cuenta: productos con IA y desarrollo de sistemas de juego.",
@@ -63,6 +63,7 @@ export const t = {
   stack_label: "Stack",
   other_projects: "Otros proyectos",
   view_site: "Ver sitio",
+  gallery_title: "El sistema en capturas",
 
   wanna_see_more: "¿Querés ver más?",
   see_all_projects: "Ver todos los proyectos",
@@ -74,14 +75,14 @@ export const t = {
   home: "Inicio",
   available_to_work: "Disponible para trabajar",
   hero_cta_projects: "Ver proyectos",
-  services_title: "Qué hago",
+  services_title: "En qué tengo experiencia",
   services: [
-    { slug: "ayres-calafate", title: "Sitios para turismo y hotelería", desc: "Webs rápidas, en varios idiomas y pensadas para SEO, con el motor de reservas integrado.", example: "Ver Ayres de Calafate" },
-    { slug: "simplicity-systems", title: "Sistemas internos", desc: "Herramientas a medida para el día a día de un negocio: reservas, disponibilidad y documentos en PDF.", example: "Ver Simplicity Systems" },
-    { slug: "ai-brief", title: "Productos con IA", desc: "Aplicaciones full stack que integran modelos de lenguaje y generación de imágenes.", example: "Ver aiBrief" },
+    { slug: "punta-norte", title: "Backend y sistemas de reservas", desc: "APIs en FastAPI + SQLite con validación de disponibilidad, roles, sesiones seguras, auditoría y exportaciones, con paneles en React.", example: "Ver caso Punta Norte" },
+    { slug: "panel-reservas", title: "Integraciones y automatización", desc: "Bots en Python que consumen APIs XML de terceros, con Playwright como respaldo, escritura en Google Sheets y deploy con systemd.", example: "Ver caso del bot" },
+    { slug: "ayres-calafate", title: "Frontend, SEO e i18n", desc: "Next.js y Astro con renderizado en servidor, tres idiomas con rutas traducidas y migraciones medidas con Lighthouse.", example: "Ver caso Ayres de Calafate" },
   ],
   connect_title: "Conectar",
   connect_subtitle: "Escribime o descargá mi información profesional.",
   meta_title: "Juan Ignacio Centeno | Desarrollador Web Full Stack",
-  meta_description: "Portfolio profesional de Juan Ignacio Centeno, Desarrollador Web Full Stack de Argentina. Descubrí mis proyectos de desarrollo y mis estudios en programación.",
+  meta_description: "Portfolio de Juan Ignacio Centeno, desarrollador full stack de Argentina (Next.js, Astro, React, Python/FastAPI) con sistemas de reservas en producción para hotelería.",
 }

@@ -2,7 +2,7 @@
 title: "Ayres Dorados | Lodge Hotel"
 summary: "Sitio para un lodge en Sierra Grande, Río Negro, hecho desde cero con Astro y React: diseño, desarrollo e integración del motor de reservas."
 category: client
-order: 2
+order: 5
 image: ../../../assets/projects/ayres_dorados.png
 role: "Diseño, desarrollo e integración del motor de reservas"
 technologies: ["Astro", "React", "Embla Carousel", "EmailJS"]
@@ -31,4 +31,4 @@ Hice el sitio desde cero: diseño, desarrollo e integración del motor de reserv
 
 ## Resultado
 
-Un sitio liviano y rápido en conexiones móviles, con un camino directo a la reserva. Además, fue la base para [Simplicity Systems](/projects/simplicity-systems/), el sistema que hoy usa la recepción del lodge, y para el [bot y panel de reservas](/projects/panel-reservas/) que controla las sobreventas.
+Un sitio liviano y rápido en conexiones móviles, con un camino directo a la reserva. Además, fue la base para las [herramientas de recepción](/projects/simplicity-systems/) que el lodge usa a diario, y para el [bot y panel de reservas](/projects/panel-reservas/) que controla las sobreventas.

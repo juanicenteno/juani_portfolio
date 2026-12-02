@@ -61,7 +61,7 @@
     </header>
 
     <h2>PERFIL PROFESIONAL</h2>
-    <p class="text">Desarrollador web programando desde 2022, con experiencia en proyectos reales para clientes del sector hotelero y turístico. Especializado en el desarrollo de sitios institucionales con Next.js, React y Astro, con foco en performance, SEO y experiencia de usuario. He liderado proyectos end-to-end: desde la arquitectura y el desarrollo front-end y back-end, hasta la administración de infraestructura Linux y la estrategia digital. Actualmente cursando la Tecnicatura Universitaria en Programación en la UTN.</p>
+    <p class="text">Desarrollador full-stack programando desde 2022. Diseñé, desarrollé y desplegué sistemas que hoy están en producción en hoteles y alojamientos de Argentina: sitios multilingües en Next.js y Astro, un CRM de reservas y un bot que concilia reservas con Google Sheets y detecta sobreventas, con backends en Python (FastAPI) y Node.js. Trabajo los proyectos de punta a punta: arquitectura, frontend, APIs, integraciones con servicios de terceros y despliegue en servidores Linux con Nginx y systemd. Actualmente curso la Tecnicatura Universitaria en Programación en la UTN.</p>
 
     <h2>EXPERIENCIA PROFESIONAL</h2>
     <div class="job keep">
@@ -72,9 +72,9 @@
         <div class="place">Sierra Grande, Argentina</div>
         <ul>
             <li>Desarrollo del sitio institucional (ayresdorados.com) con Astro y React, logrando alto rendimiento y optimización SEO desde el lanzamiento.</li>
-            <li>Construcción de un sistema interno de reservas para recepcionistas sincronizado en tiempo real con Google Sheets, eliminando procesos manuales.</li>
-            <li>Desarrollo de un generador de vouchers que automatiza la creación de documentos PDF a partir de datos cargados en el sistema.</li>
-            <li>Gestión de versionado y mantenimiento de código con Git/GitHub.</li>
+            <li>Bot en Python que cada hora concilia las reservas de Todo Alojamiento (API OTA XML, con respaldo en Playwright) con la grilla de Google Sheets: carga lo que falta en celdas libres y alerta sobreventas, cancelaciones y diferencias.</li>
+            <li>Panel /admin en React con API en FastAPI + SQLite: roles, alertas con registro de quién las resolvió, calendario de ocupación, cobros del día y avisos en vivo. Desplegado en VPS con Nginx y systemd.</li>
+            <li>Herramientas de recepción para cargar reservas y generar vouchers en PDF en el navegador (React-PDF), con Google Sheets como base de datos vía Apps Script.</li>
         </ul>
     </div>
     <div class="job keep">
@@ -117,14 +117,14 @@
 
     <h2>PROYECTOS DESTACADOS</h2>
     <div class="project keep">
+        <div><span class="project_title">Punta Norte Deptos | Web + CRM de reservas</span><span class="dot">•</span><span class="project_stack">Astro • React 19 • Python • FastAPI • SQLite • Google Sheets API • Nginx</span></div>
+        <p>Web pública y CRM para 22 departamentos en Playas Doradas, en producción. El backend es la fuente de verdad de la ocupación: impide reservas superpuestas, maneja reservas grupales, señas y pagos, empresas, adjuntos, roles e historial de cambios. Sincroniza cada cambio con Google Sheets en segundo plano y exporta a Excel (openpyxl) y PDF.</p>
+        <a href="https://puntanortedeptos.com/">https://puntanortedeptos.com/</a>
+    </div>
+    <div class="project keep">
         <div><span class="project_title">aiBrief | Asistente de branding con IA</span><span class="dot">•</span><span class="project_stack">Next.js 16 • React 19 • TypeScript • Tailwind • Node.js • MySQL • FLUX • Puppeteer</span></div>
         <p>Aplicación web full-stack que automatiza la creación de briefs de identidad de marca usando IA (paleta, tipografías, user persona) y generación visual asíncrona de logos y mockups con FLUX. Incluye chat de refinamiento en lenguaje natural y exportación a PDF idéntico al diseño con Handlebars y Puppeteer.</p>
         <a href="https://www.briefassist.site/">https://www.briefassist.site/</a>
-    </div>
-    <div class="project keep">
-        <div><span class="project_title">Simplicity Systems | Herramientas internas</span><span class="dot">•</span><span class="project_stack">Astro SSR • React 19 • React-PDF • Google Sheets • Apps Script</span></div>
-        <p>Suite de herramientas internas en producción para la recepción de Ayres Dorados. Gestiona reservas, sincroniza disponibilidad en tiempo real con Google Sheets (base de datos serverless con webhook de Google Apps Script) y genera vouchers en PDF en el navegador con @react-pdf/renderer sin costos de infraestructura.</p>
-        <a href="https://simplicitysystems.vercel.app/">https://simplicitysystems.vercel.app/</a>
     </div>
     <div class="project keep">
         <div><span class="project_title">Project Snow | Servidor FiveM &amp; Web Oficial</span><span class="dot">•</span><span class="project_stack">Lua • FiveM • QBCore • ox_lib • Next.js 16 • Tailwind • discord.js • Playwright</span></div>
@@ -145,9 +145,9 @@
     <div class="skills keep">
         <h2>HABILIDADES TÉCNICAS</h2>
         <p><b>Front-End:</b> HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Next.js, Astro, Tailwind CSS</p>
-        <p><b>Back-End &amp; APIs:</b> Node.js, Express, REST APIs, Lua, Google Apps Script</p>
-        <p><b>Bases de Datos:</b> MySQL, SQL, Google Sheets (Serverless DB)</p>
-        <p><b>DevOps &amp; Herramientas:</b> Linux (Debian), Git, GitHub, Vercel, Playwright, configuración de dominios, hosting y correos corporativos</p>
+        <p><b>Back-End &amp; APIs:</b> Python, FastAPI, Node.js, Express, REST APIs, integración de APIs XML (OTA), Google Sheets API, Google Apps Script, Lua</p>
+        <p><b>Bases de Datos:</b> SQLite, MySQL, SQL, Google Sheets como base de datos</p>
+        <p><b>DevOps &amp; Herramientas:</b> Linux (Debian), Nginx, systemd, PM2, VPS, Git, GitHub, Vercel, Playwright, Lighthouse, dominios y correos corporativos</p>
         <p><b>Diseño &amp; Prototipado:</b> Figma, Canva, UX/UI</p>
         <p><b>Inteligencia Artificial:</b> Integración de LLMs, Modelos de Generación Visual (FLUX), Prompt Engineering</p>
         <p><b>Idiomas:</b> Español nativo – Inglés intermedio</p>

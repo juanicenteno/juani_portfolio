@@ -2,7 +2,7 @@
 title: "Yvy Travel | Travel agency"
 summary: "Website for a travel agency in Buenos Aires and Misiones, Argentina, built with Next.js 16: its own visual identity and a trip builder that turns every inquiry into a ready-to-answer WhatsApp message."
 category: client
-order: 3
+order: 7
 image: ../../../assets/projects/yvy_travel.png
 highlight: "Trip builder → WhatsApp"
 role: "Design, development and VPS deployment"

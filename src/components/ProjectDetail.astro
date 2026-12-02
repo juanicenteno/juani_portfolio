@@ -16,8 +16,10 @@ interface Props {
 }
 
 const { project, lang, t } = Astro.props;
-const { title, summary, image, highlight, role, technologies, github, website } = project.data;
+const { title, summary, image, highlight, role, technologies, github, website, gallery, galleryNote } = project.data;
 const { Content } = await render(project);
+// Full-size version of each screenshot, opened in a new tab when clicked
+const galleryFull = await Promise.all((gallery ?? []).map((g) => getImage({ src: g.src, width: 1440, format: "webp" })));
 const otherProjects = (await getProjects(lang)).filter((p) => p.id !== project.id);
 const ogImage = await getImage({ src: image, width: 1200, format: "png" });
 ---
@@ -62,6 +64,29 @@ const ogImage = await getImage({ src: image, width: 1200, format: "png" });
             </div>
             <Image src={image} alt={title} widths={[720, 1440]} sizes="(min-width: 960px) 900px, 95vw" loading="eager" />
         </div>
+
+        {gallery && gallery.length > 0 && (
+            <section class="detail_gallery" aria-label={t.gallery_title}>
+                <div class="gallery_head">
+                    <h2>{t.gallery_title}</h2>
+                    {galleryNote && <p>{galleryNote}</p>}
+                </div>
+                <div class="gallery_grid">
+                    {gallery.map((shot, i) => (
+                        <figure class="gallery_item">
+                            <a href={galleryFull[i].src} target="_blank" rel="noopener" class="browser_frame">
+                                <div class="browser_bar" aria-hidden="true">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <Image src={shot.src} alt={shot.caption} widths={[480, 960, 1440]}
+                                    sizes={i === 0 || (i === gallery.length - 1 && i % 2 === 1) ? "90vw" : "(min-width: 700px) 45vw, 90vw"} loading="lazy" />
+                            </a>
+                            <figcaption>{shot.caption}</figcaption>
+                        </figure>
+                    ))}
+                </div>
+            </section>
+        )}
 
         <article class="detail_content">
             <Content />

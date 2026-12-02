@@ -95,7 +95,70 @@
     margin-bottom: 3rem;
 }
 
+/* SCREENSHOT GALLERY */
+.detail_gallery {
+    margin-bottom: 3.5rem;
+}
+
+.gallery_head {
+    margin-bottom: 1.5rem;
+}
+
+.gallery_head h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.gallery_head p {
+    font-size: 0.85rem;
+    color: var(--grey);
+    margin-top: 0.4rem;
+}
+
+.gallery_grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 1.5rem;
+}
+
+/* the first screenshot leads, full width */
+.gallery_item:first-child,
+.gallery_item:last-child:nth-child(even) {
+    grid-column: 1 / -1;
+}
+
+.gallery_item .browser_frame {
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+.gallery_item .browser_frame:hover {
+    transform: scale(1.01);
+}
+
+.gallery_item figcaption {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+@media (max-width: 700px) {
+    .gallery_grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* CASE STUDY CONTENT */
+/* diagrams inside a case study: full width of the text column */
+.detail_content img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 1.25rem 0 1.5rem;
+    border-radius: 14px;
+    border: 1px solid var(--glass-border);
+}
+
 .detail_content {
     max-width: 820px;
 }

@@ -2,7 +2,7 @@
 title: "Project Snow | Servidor FiveM"
 summary: "Servidor de rol de supervivencia post-apocalíptica sobre QBCore, con 16 scripts propios en Lua y web oficial en Next.js 16."
 category: personal
-order: 7
+order: 9
 image: ../../../assets/projects/project_snow.png
 highlight: "16 scripts propios en Lua"
 role: "Desarrollo de sistemas de juego y web"

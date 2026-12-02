@@ -2,7 +2,7 @@
 title: "aiBrief | AI branding assistant"
 summary: "A full stack app that turns a business idea into a complete brand brief, with an AI-generated logo and mockups and PDF export."
 category: personal
-order: 6
+order: 8
 image: ../../../assets/projects/ai_brief_evolved.png
 highlight: "Full stack + AI"
 role: "Own product: design, frontend and backend"

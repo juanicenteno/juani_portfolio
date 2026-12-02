@@ -61,7 +61,7 @@
     </header>
 
     <h2>PROFESSIONAL SUMMARY</h2>
-    <p class="text">Web developer coding since 2022, with hands-on experience delivering real projects for clients in the hospitality and tourism industry. Specialized in building corporate websites with Next.js, React and Astro, with a strong focus on performance, SEO and user experience. I have led projects end-to-end: from architecture and front-end and back-end development to Linux infrastructure management and digital strategy. Currently pursuing an Associate Degree in Programming at UTN (National Technological University).</p>
+    <p class="text">Full-stack developer coding since 2022. I have designed, built and deployed systems now in production at hotels and lodgings in Argentina: multilingual websites in Next.js and Astro, a booking CRM, and a bot that reconciles bookings with Google Sheets and catches overbookings, with Python (FastAPI) and Node.js backends. I work on projects end to end: architecture, frontend, APIs, third-party integrations and deployment on Linux servers with Nginx and systemd. Currently pursuing an Associate Degree in Programming at UTN (National Technological University).</p>
 
     <h2>PROFESSIONAL EXPERIENCE</h2>
     <div class="job keep">
@@ -72,9 +72,9 @@
         <div class="place">Sierra Grande, Argentina</div>
         <ul>
             <li>Built the corporate website (ayresdorados.com) with Astro and React, achieving high performance and SEO optimization from launch.</li>
-            <li>Developed an internal booking system for front-desk staff, synced in real time with Google Sheets, eliminating manual processes.</li>
-            <li>Built a voucher generator that automates the creation of PDF documents from data entered into the system.</li>
-            <li>Managed version control and code maintenance with Git/GitHub.</li>
+            <li>Python bot that reconciles Todo Alojamiento bookings (OTA XML API, with a Playwright fallback) against the Google Sheets grid every hour: fills in what's missing in free cells and flags overbookings, cancellations and mismatches.</li>
+            <li>React /admin dashboard backed by a FastAPI + SQLite API: roles, alerts with a log of who resolved them, occupancy calendar, daily collections and live notifications. Deployed on a VPS with Nginx and systemd.</li>
+            <li>Front-desk tools to enter bookings and generate PDF vouchers in the browser (React-PDF), using Google Sheets as the database through Apps Script.</li>
         </ul>
     </div>
     <div class="job keep">
@@ -117,14 +117,14 @@
 
     <h2>FEATURED PROJECTS</h2>
     <div class="project keep">
+        <div><span class="project_title">Punta Norte Deptos | Website + booking CRM</span><span class="dot">•</span><span class="project_stack">Astro • React 19 • Python • FastAPI • SQLite • Google Sheets API • Nginx</span></div>
+        <p>Public website and CRM for 22 apartments in Playas Doradas, in production. The backend is the source of truth for occupancy: it blocks overlapping bookings and handles group bookings, deposits and payments, companies, attachments, roles and an audit log. Every change is synced to Google Sheets in the background, with Excel (openpyxl) and PDF exports.</p>
+        <a href="https://puntanortedeptos.com/">https://puntanortedeptos.com/</a>
+    </div>
+    <div class="project keep">
         <div><span class="project_title">aiBrief | AI-powered branding assistant</span><span class="dot">•</span><span class="project_stack">Next.js 16 • React 19 • TypeScript • Tailwind • Node.js • MySQL • FLUX • Puppeteer</span></div>
         <p>Full-stack web application that automates the creation of brand identity briefs using AI (color palette, typography, user persona) with asynchronous visual generation of logos and mockups via FLUX. Includes a natural-language refinement chat and PDF export that matches the on-screen design, built with Handlebars and Puppeteer.</p>
         <a href="https://www.briefassist.site/">https://www.briefassist.site/</a>
-    </div>
-    <div class="project keep">
-        <div><span class="project_title">Simplicity Systems | Internal tools</span><span class="dot">•</span><span class="project_stack">Astro SSR • React 19 • React-PDF • Google Sheets • Apps Script</span></div>
-        <p>Suite of internal tools in production for the Ayres Dorados front desk. Manages bookings, syncs availability in real time with Google Sheets (a serverless database with a Google Apps Script webhook) and generates PDF vouchers in the browser with @react-pdf/renderer at zero infrastructure cost.</p>
-        <a href="https://simplicitysystems.vercel.app/">https://simplicitysystems.vercel.app/</a>
     </div>
     <div class="project keep">
         <div><span class="project_title">Project Snow | FiveM Server &amp; Official Website</span><span class="dot">•</span><span class="project_stack">Lua • FiveM • QBCore • ox_lib • Next.js 16 • Tailwind • discord.js • Playwright</span></div>
@@ -145,9 +145,9 @@
     <div class="skills keep">
         <h2>TECHNICAL SKILLS</h2>
         <p><b>Front-End:</b> HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Next.js, Astro, Tailwind CSS</p>
-        <p><b>Back-End &amp; APIs:</b> Node.js, Express, REST APIs, Lua, Google Apps Script</p>
-        <p><b>Databases:</b> MySQL, SQL, Google Sheets (Serverless DB)</p>
-        <p><b>DevOps &amp; Tools:</b> Linux (Debian), Git, GitHub, Vercel, Playwright, domain, hosting and corporate email setup</p>
+        <p><b>Back-End &amp; APIs:</b> Python, FastAPI, Node.js, Express, REST APIs, XML API integration (OTA), Google Sheets API, Google Apps Script, Lua</p>
+        <p><b>Databases:</b> SQLite, MySQL, SQL, Google Sheets as a database</p>
+        <p><b>DevOps &amp; Tools:</b> Linux (Debian), Nginx, systemd, PM2, VPS, Git, GitHub, Vercel, Playwright, Lighthouse, domains and corporate email</p>
         <p><b>Design &amp; Prototyping:</b> Figma, Canva, UX/UI</p>
         <p><b>Artificial Intelligence:</b> LLM integration, visual generation models (FLUX), prompt engineering</p>
         <p><b>Languages:</b> Spanish (native) – English (intermediate)</p>

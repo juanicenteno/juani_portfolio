@@ -1,8 +1,8 @@
 ---
-title: "Simplicity Systems | Internal tools"
+title: "Front desk tools | Ayres Dorados"
 summary: "A management system the Ayres Dorados front desk uses every day to enter bookings, track availability and generate PDF vouchers."
 category: client
-order: 5
+order: 6
 image: ../../../assets/projects/simplicity_systems.png
 highlight: "In use at Ayres Dorados"
 role: "Full design and development"

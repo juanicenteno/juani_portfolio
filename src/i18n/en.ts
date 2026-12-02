@@ -3,7 +3,7 @@ export const t = {
   hello_im: "Hi, I'm Juan Ignacio!",
   hello_subtitle: "Full Stack",
   hello_subtitlePartColor: "Web Developer",
-  hello_subtitlePart2: "Based in Argentina, I build fast, scalable web products focused on real results.",
+  hello_subtitlePart2: "Based in Argentina. I build systems running in production for hotels: Next.js and Astro frontends, Python APIs with FastAPI, and bots that connect booking engines to Google Sheets.",
   my_mission: "Studying at UTN",
   my_missionSubtitle: "Currently enrolled in the",
   my_missionSubtitleColor: "University Technician in Programming.",
@@ -16,9 +16,9 @@ export const t = {
 
   i_am: "I'm a",
   about_meDescColor: "full stack web developer",
-  about_meDesc: "focused on the modern ecosystem:",
-  about_meDescColor2: "Next.js, Astro and React.",
-  about_meDesc2: "I've been coding since 2022 and have worked on real projects for clients in the hospitality and tourism industry in Argentina.",
+  about_meDesc: "working with",
+  about_meDescColor2: "Next.js, Astro, React and Python (FastAPI).",
+  about_meDesc2: "I've designed, built and deployed systems that hotels and lodgings in Argentina use every day: multilingual websites, a booking CRM and a bot that catches overbookings.",
 
   about_meDesc3: "Before switching to development, I worked in digital communications — which gives me a broader perspective on how technical decisions affect the end user.",
   about_meDescColor4: "",
@@ -28,7 +28,7 @@ export const t = {
   about_meDescColor5: "University Technician in Programming",
   about_meDesc6: "at UTN.",
   about_meDescColor6: "",
-  about_meDesc7: "I wrote my first line of code around",
+  about_meDesc7: "I wrote my first line of code in",
   about_meDesc8: "and I haven't stopped building since.",
 
   visit_gitHub: "Visit my GitHub",
@@ -52,7 +52,7 @@ export const t = {
   university_follow: "Follow my progress →",
 
   projects_title: "Featured Projects",
-  projects_subTitle: "Real work for real clients: websites and tools focused on performance, SEO and solving concrete business problems.",
+  projects_subTitle: "Systems running in production for real clients. Each case study covers the problem, the architecture and the technical decisions I made.",
   projects_client_title: "Client work",
   projects_personal_title: "Products & personal projects",
   projects_personal_subTitle: "What I build on my own: AI products and game systems development.",
@@ -63,6 +63,7 @@ export const t = {
   stack_label: "Stack",
   other_projects: "Other projects",
   view_site: "Live site",
+  gallery_title: "The system in screenshots",
 
   wanna_see_more: "Want to see more?",
   see_all_projects: "See all projects",
@@ -74,14 +75,14 @@ export const t = {
   home: "Home",
   available_to_work: "Available to work",
   hero_cta_projects: "See projects",
-  services_title: "What I do",
+  services_title: "What I've worked on",
   services: [
-    { slug: "ayres-calafate", title: "Hospitality & tourism websites", desc: "Fast, multilingual, SEO-ready websites with the booking engine built in.", example: "See Ayres de Calafate" },
-    { slug: "simplicity-systems", title: "Internal systems", desc: "Custom tools for a business's day-to-day work: bookings, availability and PDF documents.", example: "See Simplicity Systems" },
-    { slug: "ai-brief", title: "AI products", desc: "Full stack applications that integrate language models and image generation.", example: "See aiBrief" },
+    { slug: "punta-norte", title: "Backend & booking systems", desc: "FastAPI + SQLite APIs with availability validation, roles, secure sessions, audit logs and exports, with React dashboards.", example: "See the Punta Norte case" },
+    { slug: "panel-reservas", title: "Integrations & automation", desc: "Python bots that consume third-party XML APIs, with Playwright as a fallback, Google Sheets writes and systemd deployment.", example: "See the bot case" },
+    { slug: "ayres-calafate", title: "Frontend, SEO & i18n", desc: "Next.js and Astro with server rendering, three languages with translated routes, and migrations measured with Lighthouse.", example: "See the Ayres de Calafate case" },
   ],
   connect_title: "Connect",
   connect_subtitle: "Write to me or download my professional info.",
   meta_title: "Juan Ignacio Centeno | Full Stack Web Developer",
-  meta_description: "Professional portfolio of Juan Ignacio Centeno, Full Stack Web Developer from Argentina. Discover my web development projects and programming studies.",
+  meta_description: "Portfolio of Juan Ignacio Centeno, full stack developer from Argentina (Next.js, Astro, React, Python/FastAPI) with booking systems in production for hotels.",
 }
